@@ -1,0 +1,28 @@
+
+const savingsGoal = 100000;
+
+let balance = 0;
+let deposits = 0;
+
+function updateDashboard() {
+  const percentage = Math.min(
+    (balance / savingsGoal) * 100,
+    100
+  );
+
+  document.getElementById("balance").textContent =
+    "₱" + balance.toLocaleString("en-PH", {
+      minimumFractionDigits: 2
+    });
+
+  document.getElementById("deposits").textContent =
+    deposits;
+
+  document.getElementById("progress").style.width =
+    percentage + "%";
+
+  document.getElementById("progress-text").textContent =
+    percentage.toFixed(1) + "% completed";
+}
+
+updateDashboard();
