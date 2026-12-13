@@ -1,0 +1,121 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff5f8;
+  color: #704456;
+}
+
+header {
+  background: #e9a3bd;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header h1 {
+  margin-bottom: 8px;
+  font-size: 26px;
+}
+
+header p {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 550px;
+  margin: 25px auto;
+  padding: 0 18px;
+}
+
+.welcome {
+  margin-bottom: 22px;
+}
+
+.welcome h2 {
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: #a47b8d;
+  font-size: 14px;
+}
+
+.goal-card, .stat-card, .activity {
+  background: white;
+  border-radius: 18px;
+  padding: 23px;
+  margin-bottom: 16px;
+  box-shadow: 0 5px 18px #e9a3bd25;
+}
+
+.small-title {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.goal-card h2 {
+  color: #d65e91;
+  font-size: 30px;
+  margin: 15px 0;
+}
+
+.progress {
+  background: #f8dce7;
+  height: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: #df82a8;
+}
+
+#progress-text {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stat-card {
+  padding: 17px;
+}
+
+.stat-card p {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.stat-card h3 {
+  font-size: 19px;
+  color: #d65e91;
+}
+
+.activity h3 {
+  margin-bottom: 10px;
+}
+
+.activity p {
+  font-size: 13px;
+  color: #a47b8d;
+}
+
+footer {
+  text-align: center;
+  color: #b88b9e;
+  font-size: 12px;
+  padding: 20px;
+}
